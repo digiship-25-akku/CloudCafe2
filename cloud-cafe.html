@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Cafe</title>
+<meta name="claude:search" content="A cute pastel pink, lavender and cream cafe website for Cloud Cafe with home, about, drink menu with prices, why us, owner message and contact sections. Visitors scroll through and browse the drinks.">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ffc9de;--rose:#e56b9f;--lav:#c9b6f2;--purple:#7b5ea7;--cream:#fff7e8;--ink:#4f3a68}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Quicksand',system-ui,sans-serif;font-weight:600;background:var(--cream);color:var(--ink);line-height:1.7;overflow-x:hidden}
+h1,h2,h3{font-family:'Fredoka',system-ui,sans-serif;line-height:1.2}
+section{padding:90px 20px;position:relative}
+.wrap{max-width:1050px;margin:auto}
+.head{text-align:center;margin-bottom:46px}
+.head small{display:inline-block;background:#fff;color:var(--rose);padding:4px 16px;border-radius:30px;margin-bottom:12px}
+.head h2{font-size:clamp(2rem,7vw,3rem);color:var(--purple)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(255,247,232,.93);backdrop-filter:blur(8px);box-shadow:0 4px 20px rgba(123,94,167,.12)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:10px 16px}
+.logo{font-family:'Pacifico',cursive;font-size:1.4rem;color:var(--rose);text-decoration:none}
+.links{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+.links a{white-space:nowrap;text-decoration:none;color:var(--purple);padding:5px 12px;border-radius:30px;font-size:.92rem}
+.links a:hover{background:var(--pink)}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#home">☁️ Cloud Cafe</a>
+  <div class="links">
+    <a href="#home">Home</a><a href="#about">Our Story</a><a href="#menu">Drinks</a><a href="#pastry">Pastry</a><a href="#dessert">Desserts</a><a href="#special">Special</a><a href="#why">Why Us</a><a href="#reviews">Reviews</a><a href="#hours">Hours</a><a href="#owner">Owner</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<!-- ========== HOME ========== -->
+<style>
+#home{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:linear-gradient(180deg,#cdbcf5 0%,#ffcfe2 60%,#fff7e8 100%)}
+#home h1{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(3.6rem,17vw,8.5rem);color:#fff;text-shadow:0 6px 0 var(--rose),0 14px 30px rgba(123,94,167,.35);line-height:1.35}
+.tag{font-family:'Fredoka';font-size:clamp(1.15rem,4.8vw,1.8rem);color:var(--ink);margin:8px 0 30px}
+.btn{display:inline-block;text-decoration:none;font-family:'Fredoka';padding:13px 30px;border-radius:40px;margin:6px;background:var(--purple);color:#fff;box-shadow:0 8px 20px rgba(123,94,167,.35);transition:transform .2s}
+.btn.alt{background:#fff;color:var(--rose)}
+.btn:hover{transform:translateY(-4px)}
+.cloud{position:absolute;width:130px;height:44px;background:#fff;border-radius:50px;opacity:.85;animation:drift 8s ease-in-out infinite alternate}
+.cloud::before,.cloud::after{content:'';position:absolute;background:#fff;border-radius:50%}
+.cloud::before{width:62px;height:62px;top:-30px;left:20px}
+.cloud::after{width:46px;height:46px;top:-20px;right:20px}
+@keyframes drift{from{transform:translateX(-18px)}to{transform:translateX(26px)}}
+.star{position:absolute;font-size:1.6rem;animation:twinkle 2.5s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.25;transform:scale(.7)}}
+.hero-cup{width:130px;margin:0 auto 6px;display:block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+</style>
+<section id="home">
+  <span class="cloud" style="top:9%;left:5%"></span>
+  <span class="cloud" style="top:17%;right:3%;animation-delay:-3s;scale:.7"></span>
+  <span class="cloud" style="bottom:13%;left:8%;animation-delay:-5s;scale:.6"></span>
+  <span class="cloud" style="bottom:7%;right:9%;animation-delay:-2s"></span>
+  <span class="star" style="top:28%;left:13%">✨</span>
+  <span class="star" style="top:10%;left:55%;animation-delay:1s">⭐</span>
+  <span class="star" style="bottom:25%;right:12%;animation-delay:.5s">💖</span>
+  <div style="position:relative">
+    <svg class="hero-cup" viewBox="0 0 120 120" aria-label="Smiling cloud cup">
+      <g fill="#fff"><circle cx="42" cy="38" r="18"/><circle cx="64" cy="28" r="22"/><circle cx="84" cy="40" r="16"/></g>
+      <path d="M28 46h66l-8 58q-2 10-12 10H48q-10 0-12-10z" fill="#ffb3d1"/>
+      <circle cx="50" cy="73" r="4" fill="#4f3a68"/><circle cx="72" cy="73" r="4" fill="#4f3a68"/>
+      <path d="M54 83q7 8 14 0" stroke="#4f3a68" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="42" cy="83" rx="6" ry="4" fill="#ff7fae"/><ellipse cx="80" cy="83" rx="6" ry="4" fill="#ff7fae"/>
+    </svg>
+    <h1>Cloud Cafe</h1>
+    <p class="tag">“Sip the Sky, Taste the Dream”</p>
+    <a class="btn" href="#menu">🍹 See Our Menu</a>
+    <a class="btn alt" href="#contact">📍 Visit Us</a>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<style>
+.about-box{background:#fff;border:4px dashed var(--lav);border-radius:40px;padding:40px 26px;text-align:center;max-width:760px;margin:auto;font-size:1.1rem;box-shadow:0 15px 40px rgba(123,94,167,.13)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.chips span{background:var(--cream);border-radius:30px;padding:8px 18px;color:var(--purple)}
+</style>
+<section id="about">
+  <div class="head"><small>🌸 our little story</small><h2>Our Story</h2></div>
+  <div class="about-box">
+    <p>Welcome to Cloud Cafe, a dreamy and cute little cafe where every corner feels as soft as a cloud.
+    Here you will find the tastiest and prettiest drinks, made with lots of love.
+    From fluffy cotton candy shakes to sky blue sodas, every sip is a tiny happy moment.
+    Come with your friends, your family or just your sweet self.
+    Sit back, relax and let your day turn a little more magical. ✨</p>
+    <div class="chips"><span>☁️ Dreamy vibes</span><span>🎀 Cute corners</span><span>🍓 Yummy sips</span></div>
+  </div>
+</section>
+
+<!-- ========== MENU ========== -->
+<style>
+#menu{background:linear-gradient(180deg,#fff7e8,#e8ddfb 20%,#ffdce9 90%,#fff7e8)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+.card{background:#fff;border-radius:34px;width:300px;max-width:100%;padding:24px;text-align:center;box-shadow:0 14px 34px rgba(123,94,167,.16);transition:transform .25s}
+.card:hover{transform:translateY(-10px) rotate(-1deg)}
+.art{background:var(--bg);border-radius:26px;padding:14px;margin-bottom:16px}
+.art svg{width:130px;height:160px}
+.card h3{color:var(--purple);font-size:1.4rem;margin-bottom:6px}
+.price{display:inline-block;margin-top:14px;background:var(--rose);color:#fff;font-family:'Fredoka';font-size:1.2rem;padding:5px 22px;border-radius:30px}
+.note{text-align:center;margin-top:30px;font-size:.85rem;opacity:.75}
+</style>
+<section id="menu">
+  <div class="head"><small>🍭 sip something sweet</small><h2>Drinks Menu</h2></div>
+
+  <!-- One glass design, reused for every drink -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="glass" viewBox="0 0 120 150">
+      <path d="M70 48L86 6" stroke="#7b5ea7" stroke-width="7" stroke-linecap="round"/>
+      <path d="M26 46h68L84 136q-1 8-10 8H46q-9 0-10-8z" fill="#fff" opacity=".85"/>
+      <path d="M30 62h60l-8 72q-1 5-7 5H45q-6 0-7-5z" fill="currentColor"/>
+      <circle cx="48" cy="98" r="3.5" fill="#4f3a68"/><circle cx="72" cy="98" r="3.5" fill="#4f3a68"/>
+      <path d="M54 106q6 7 12 0" stroke="#4f3a68" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <circle cx="40" cy="108" r="5" fill="#ff8fb8" opacity=".7"/><circle cx="80" cy="108" r="5" fill="#ff8fb8" opacity=".7"/>
+    </symbol>
+  </svg>
+
+  <div class="wrap grid">
+    <article class="card">
+      <div class="art" style="--bg:#ffe3ef"><svg viewBox="0 0 120 150" style="color:#ff9ec6"><use href="#glass"/><g fill="#ffc4e1"><circle cx="44" cy="44" r="17"/><circle cx="62" cy="34" r="20"/><circle cx="78" cy="46" r="15"/></g></svg></div>
+      <h3>Cotton Candy Shake</h3>
+      <p>A fluffy pink hug in a glass, topped with a cloud of sweet cotton candy. 🎀</p>
+      <span class="price">₹149</span>
+    </article>
+    <article class="card">
+      <div class="art" style="--bg:#dff1ff"><svg viewBox="0 0 120 150" style="color:#86cdf7"><use href="#glass"/><g fill="#fff" stroke="#86cdf7" stroke-width="2"><circle cx="42" cy="50" r="9"/><circle cx="60" cy="38" r="6"/><circle cx="50" cy="24" r="4"/></g></svg></div>
+      <h3>Blue Sky Soda</h3>
+      <p>Fizzy, cool and sky blue. Little bubbles that dance like a sunny day. 🫧</p>
+      <span class="price">₹99</span>
+    </article>
+    <article class="card">
+      <div class="art" style="--bg:#f3e9de"><svg viewBox="0 0 120 150" style="color:#c99b7a"><use href="#glass"/><g fill="#fffaf2" stroke="#e8d5c0"><circle cx="43" cy="49" r="15"/><circle cx="76" cy="49" r="15"/><circle cx="60" cy="40" r="19"/></g></svg></div>
+      <h3>Cloud Coffee</h3>
+      <p>Smooth coffee under a soft, creamy foam cloud. Your cosy morning friend. ☕</p>
+      <span class="price">₹129</span>
+    </article>
+    <article class="card">
+      <div class="art" style="--bg:#ffe6ea"><svg viewBox="0 0 120 150" style="color:#ffb0bf"><use href="#glass"/><path d="M34 32q14-9 28 0 0 18-14 30-14-12-14-30z" fill="#f25c7a"/><path d="M38 31l10-9 10 9-10 4z" fill="#77bf78"/></svg></div>
+      <h3>Strawberry Milk</h3>
+      <p>Creamy milk blushing with juicy strawberry. Sweet, soft and super cute. 🍓</p>
+      <span class="price">₹119</span>
+    </article>
+    <article class="card">
+      <div class="art" style="--bg:#fff2cc"><svg viewBox="0 0 120 150" style="color:#ffc43d"><use href="#glass"/><circle cx="36" cy="46" r="18" fill="#ffd45c"/><circle cx="36" cy="46" r="12" fill="#ffae2b"/></svg></div>
+      <h3>Mango Shake</h3>
+      <p>Thick, golden and full of mango happiness. A sip of pure sunshine. 🥭</p>
+      <span class="price">₹109</span>
+    </article>
+  </div>
+  <p class="note">Sample prices. Update them before opening.</p>
+</section>
+
+<!-- ========== PASTRY, DESSERTS, SPECIAL ========== -->
+<style>
+.treat{font-size:5rem;line-height:1.7}
+.special{max-width:760px;margin:auto;text-align:center;color:#fff;background:linear-gradient(135deg,#e56b9f,#8f6cc4);border-radius:44px;padding:44px 24px;border:6px solid #fff;box-shadow:0 20px 45px rgba(123,94,167,.35)}
+.special .big{font-size:6rem;line-height:1.3;animation:bob 3s ease-in-out infinite}
+.special h3{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(1.9rem,8vw,3rem);line-height:1.5;margin:8px 0}
+.special .price{background:#fff;color:#c4417a}
+</style>
+<section id="pastry" style="background:#fff7e8">
+  <div class="head"><small>🥐 freshly baked</small><h2>Pastry Corner</h2></div>
+  <div class="wrap grid">
+    <article class="card">
+      <div class="art treat" style="--bg:#ffe3ef">🧁</div>
+      <h3>Rosy Cloud Cupcake</h3>
+      <p>Soft vanilla cupcake wearing a swirl of pink cream.</p>
+      <span class="price">₹79</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#fff2cc">🥐</div>
+      <h3>Butter Moon Croissant</h3>
+      <p>Flaky, golden and buttery, warm from the oven.</p>
+      <span class="price">₹99</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#ffe6ea">🍰</div>
+      <h3>Strawberry Dream Pastry</h3>
+      <p>Light sponge layered with cream and strawberry.</p>
+      <span class="price">₹129</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#f3e9de">🍫</div>
+      <h3>Choco Puff Pastry</h3>
+      <p>Crisp puff with a melty chocolate heart.</p>
+      <span class="price">₹89</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#ece3fc">🫐</div>
+      <h3>Lavender Berry Muffin</h3>
+      <p>Fluffy muffin dotted with juicy blueberries.</p>
+      <span class="price">₹85</span>
+    </article>
+  </div>
+  <p class="note">Sample items and prices. Update them before opening.</p>
+</section>
+
+<section id="dessert" style="background:linear-gradient(180deg,#fff7e8,#ffdce9,#fff7e8)">
+  <div class="head"><small>🍨 sweet treats</small><h2>Sweet Desserts</h2></div>
+  <div class="wrap grid">
+    <article class="card">
+      <div class="art treat" style="--bg:#ffe3ef">🍨</div>
+      <h3>Unicorn Sundae</h3>
+      <p>Three pastel scoops with sprinkles and cream.</p>
+      <span class="price">₹159</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#fff2cc">🍮</div>
+      <h3>Wobbly Caramel Pudding</h3>
+      <p>Silky pudding with a glossy caramel top.</p>
+      <span class="price">₹99</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#ffe6ea">🍓</div>
+      <h3>Berry Waffle Cloud</h3>
+      <p>Crispy waffle with strawberries and whipped cream.</p>
+      <span class="price">₹169</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#f3e9de">🍩</div>
+      <h3>Sprinkle Donut</h3>
+      <p>Soft donut with sweet icing and rainbow sprinkles.</p>
+      <span class="price">₹69</span>
+    </article>
+    <article class="card">
+      <div class="art treat" style="--bg:#ece3fc">🥞</div>
+      <h3>Fluffy Pancake Stack</h3>
+      <p>Warm pancakes with honey and butter.</p>
+      <span class="price">₹139</span>
+    </article>
+  </div>
+  <p class="note">Sample items and prices. Update them before opening.</p>
+</section>
+
+<section id="special">
+  <div class="head"><small>⭐ chef's favourite</small><h2>Today's Special Dessert</h2></div>
+  <div class="special">
+    <div class="big">🍨☁️🍰</div>
+    <h3>Cloud Heaven Sundae</h3>
+    <p>Vanilla and strawberry ice cream on soft cake, topped with a puff of cotton candy, cherries and a sprinkle of stars.</p>
+    <span class="price">₹229</span>
+  </div>
+</section>
+
+<!-- ========== WHY US ========== -->
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+.why div{background:var(--c);border-radius:32px 32px 80px 32px;padding:34px 24px}
+.why b{font-size:2.6rem;display:block}
+.why h3{color:var(--purple);margin:8px 0}
+.lead{text-align:center;max-width:620px;margin:-24px auto 40px;font-size:1.1rem}
+</style>
+<section id="why">
+  <div class="wrap">
+    <div class="head"><small>💖 why you'll love us</small><h2>Why Us?</h2></div>
+    <p class="lead">We make fresh, tasty and cute drinks, so every cup looks as lovely as it tastes.</p>
+    <div class="why">
+      <div style="--c:#ffd9e8"><b>🌿</b><h3>Fresh</h3><p>Every drink is prepared fresh when you order it.</p></div>
+      <div style="--c:#e4d8fb"><b>😋</b><h3>Tasty</h3><p>Sweet, creamy and fizzy flavours that make you smile.</p></div>
+      <div style="--c:#ffedc4"><b>🎀</b><h3>Cute</h3><p>Pretty toppings and happy cups, perfect for photos.</p></div>
+      <div style="--c:#d9efff"><b>☁️</b><h3>Cosy</h3><p>A calm, dreamy corner to relax and chat.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== HAPPY MOMENTS ========== -->
+<style>
+#moments{background:var(--lav);text-align:center}
+.steps{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.steps div{background:#fff;border-radius:50%;width:190px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:6px solid var(--pink)}
+.steps b{font-size:2.8rem}
+</style>
+<section id="moments">
+  <div class="head"><small>🌈 your dreamy visit</small><h2>Happy Moments</h2></div>
+  <div class="steps">
+    <div><b>🍹</b>Pick a drink</div>
+    <div><b>🛋️</b>Find a cosy seat</div>
+    <div><b>📸</b>Click a cute photo</div>
+    <div><b>🥰</b>Sip and smile</div>
+  </div>
+</section>
+
+<!-- ========== OWNER MESSAGE ========== -->
+<style>
+.letter{max-width:700px;margin:auto;background:#fff;border-radius:30px;padding:42px 28px;box-shadow:12px 12px 0 var(--pink);font-size:1.08rem}
+.letter p{margin-bottom:14px}
+.sign{font-family:'Pacifico',cursive;color:var(--rose);font-size:1.3rem;text-align:right}
+</style>
+<section id="owner">
+  <div class="head"><small>💌 a note for you</small><h2>Owner's Message</h2></div>
+  <div class="letter">
+    <p>Dear sweet friend,</p>
+    <p>Cloud Cafe is my little dream. I wanted to make a place where you can forget your worries for a while, enjoy a yummy drink and feel truly happy.</p>
+    <p>Every cup we make carries a little love. Thank you for being a part of this dream. I can't wait to welcome you! 🌸</p>
+    <p class="sign">With love,<br>[Yaha apna naam likhna]</p>
+  </div>
+</section>
+
+<!-- ========== REVIEWS ========== -->
+<style>
+.reviews,.hours{max-width:1000px;margin:auto}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;text-align:center}
+.reviews div{background:#fff;border-radius:30px;padding:30px 22px;border:3px dashed var(--pink)}
+.stars{color:var(--rose);font-size:1.5rem}
+.hours{max-width:560px;background:#fff;border-radius:34px;padding:26px;box-shadow:12px 12px 0 var(--lav)}
+.hours p{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 4px;border-bottom:2px dotted var(--pink)}
+</style>
+<section id="reviews">
+  <div class="head"><small>💬 sweet words</small><h2>Reviews</h2></div>
+  <div class="reviews">
+    <div><p class="stars">☆☆☆☆☆</p><p>[Yaha customer ka asli review likhna]</p><b>— [Customer ka naam]</b></div>
+    <div><p class="stars">☆☆☆☆☆</p><p>[Yaha customer ka asli review likhna]</p><b>— [Customer ka naam]</b></div>
+    <div><p class="stars">☆☆☆☆☆</p><p>[Yaha customer ka asli review likhna]</p><b>— [Customer ka naam]</b></div>
+  </div>
+</section>
+
+<!-- ========== HOURS ========== -->
+<section id="hours">
+  <div class="head"><small>⏰ come on over</small><h2>Opening Hours</h2></div>
+  <div class="hours">
+    <p><span>Monday – Friday</span><span>10:00 AM – 9:00 PM</span></p>
+    <p><span>Saturday</span><span>9:00 AM – 10:00 PM</span></p>
+    <p><span>Sunday</span><span>9:00 AM – 10:00 PM</span></p>
+  </div>
+  <p class="note">Sample timing. Apna asli time likhein.</p>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<style>
+#contact{background:linear-gradient(180deg,#fff7e8,#ffd6e7)}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;text-align:center}
+.contacts div{background:#fff;border-radius:30px;padding:30px 20px;box-shadow:0 12px 30px rgba(123,94,167,.14);overflow-wrap:anywhere}
+.contacts b{font-size:2.4rem}
+.contacts h3{color:var(--purple);margin:6px 0}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <div class="head"><small>📮 say hello</small><h2>Contact Us</h2></div>
+    <div class="contacts">
+      <!-- Apni details yaha badlo -->
+      <div><b>👩‍🍳</b><h3>Owner Name</h3><p>[Yaha apna naam likhna]</p></div>
+      <div><b>📞</b><h3>Phone Number</h3><p>[Yaha apna number likhna]</p></div>
+      <div><b>🏡</b><h3>Address</h3><p>[Your Address]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<style>
+footer{background:var(--purple);color:#fff;text-align:center;padding:60px 20px 34px;border-radius:50px 50px 0 0}
+footer h2{font-family:'Pacifico',cursive;font-weight:400;font-size:clamp(2.4rem,10vw,4rem);color:var(--pink);line-height:1.5}
+footer a{color:#fff}
+</style>
+<footer>
+  <h2>Thank You! 💕</h2>
+  <p>Come again soon to Cloud Cafe ☁️<br><i>Sip the Sky, Taste the Dream</i></p>
+  <p style="margin-top:22px"><a href="#home">⬆ Back to top</a></p>
+</footer>
+<style>
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .7s,transform .7s}
+.reveal.show{opacity:1;transform:none}
+</style>
+<script>
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}));
+  document.querySelectorAll('.head,.card,.about-box,.special,.why>div,.letter,.reviews>div,.hours,.contacts>div').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+}
+</script>
+</body>
+</html>
